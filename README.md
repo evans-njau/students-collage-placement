@@ -35,7 +35,7 @@ The dashboard visualizes:
 
 | File | Description |
 |------|--------------|
-| 'collage_student_placement_dataset.csv' | The original dataset in csv format |
+| `collage_student_placement_dataset.csv` | The original dataset in csv format |
 | `collage_placement.xlsx` | The cleaned and analyzed Excel workbook containing raw data, pivot tables, and visualizations |
 | `Screenshot (37).png` | Dashboard screenshot showing the summary visualization |
 
